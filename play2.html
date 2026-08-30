@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TEXT INVADERS</title>
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link href="https://fonts.googleapis.com/css?family=Lexend+Zetta&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://kit.fontawesome.com/11cc7c6173.js" crossorigin="anonymous"></script>
+<script src="/playfiles/jquery-3.4.1.js"></script>
+<meta charset="UTF-8">
+<style>
+        marquee{
+                -webkit-user-select: none; 
+                -ms-user-select: none; 
+                user-select: none;
+                font-family: 'Arial', sans-serif;
+                color:green;
+                font-size:100%;
+                }
+        @font-face {
+          font-family: 'vga';
+          src: url('PcSeniorRegular-OEnd.ttf') format('truetype'); /* Chrome 4+, Firefox 3.5, Opera 10+, Safari 3—5 */
+        }
+        a{
+          font-family: 'vga';
+          font-size:100%;
+          color:green;
+        }
+        p{
+          font-family: 'vga';
+          font-size:100%;
+          color:green;
+        }
+        div.mane {
+          /*border: 10px solid #000000;*/
+          background-color: #000000;
+          width: 98%;
+          height: 100%;
+          border: 1px solid #56FF00;
+          background: #000000;
+          cursor:crosshair;
+          line-height: 50%;
+        }
+        .header {  
+          z-index: 2;
+          position: -webkit-sticky;
+          position: fixed;
+          left: 0;
+          bottom: 100;
+          background-color: black;
+          width: 100%;
+          border-bottom: 1px solid green;
+        }
+        .footer {
+          z-index: 2;
+          position: fixed;
+          left: 0;
+          bottom: 0;
+          width: 100%;
+          text-align: center;
+          background-color: black;
+          border-top: 1px solid green;
+        }
+        #gameWon {
+          z-index: 3;
+          border: 1px solid #56FF00;
+          background-color: black;
+          position: fixed;
+          top: calc(50vh - 201px);
+          right: calc(50vw - 201px);
+          margin: auto;
+          visibility: hidden;
+          display: block;
+          width: 200px;
+          height: 200px;
+          text-align: center;
+          font-family: 'vga';
+          color:green;
+          border-collapse: collapse;
+        }
+        #gameLost {
+          z-index: 3;
+          border: 1px solid #56FF00;
+          background-color: black;
+          position: fixed;
+          top: calc(50vh - 201px);
+          right: calc(50vw - 201px);
+          margin: auto;
+          visibility: hidden;
+          display: block;
+          width: 200px;
+          height: 200px;
+          text-align: center;
+          font-family: 'vga';
+          color:green;
+          border-collapse: collapse;
+        }
+        .hrow::after {
+          box-sizing: border-box;
+          content: "";
+          clear: both;
+          display: table;
+        }
+        
+        [class*="col-"] {
+          float: left;
+          text-align: center;
+        }
+
+        .col-a {width: 8.33%;}
+        .col-b {width: 30.55%;}
+</style>
+<!--<style>
+        /* SCROLLBAR */
+        ::-webkit-scrollbar {
+          width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+          background: #1a1a1a; 
+        }
+        /* Handle */
+        ::-webkit-scrollbar-thumb {
+          background: #009900; 
+        }
+        ::-webkit-scrollbar-thumb:hover {
+          background: #009900; 
+        }
+</style>-->
+</head>
+
+<!--ENDHEAD-->
+
+<body bgcolor="#000000">
+<div class="header">
+        <div class="hrow">
+                <div class="col-a">
+                        <p>
+                                <a href="index.html">
+                                        <i class="fas fa-home"></i>
+                                </a>
+                        </p>
+                </div>
+                <div class="col-b">
+                        <p><span id="scoreee" style="font-family: 'vga'; color:green; font-size:100%;"></span> PTS </p>
+                </div>
+                <div class="col-b">
+                        <p><span id="countdown" style="font-family: 'vga'; color:green; font-size:100%;"></span></p>
+                </div>
+                <div class="col-b">
+                        <p>LEVEL 2</p>
+                </div>
+        </div>
+        <audio hidden autoplay src="/playfiles/v302files/music.ogg" type="audio/ogg">ERROR.</audio>
+</div>
+<div id="gameWon">
+        <p style="test-allign: center;">GAME WON!</p>
+        <p><a href="/play3.html" style="text-allign: center;">CONTINUE TO LEVEL 3 <i class="fas fa-arrow-right"></i> </a></p>
+</div>
+<div id="gameLost">
+        <p style="text-allign: center">LOSS:</p>
+        <p style=" text-allign: center;">GAME OVER</p>
+        <p><a href="/" style="text-allign: center;">RETURN HOME <i class="fas fa-home"></i></a></p>
+</div>
+
+<marquee behavior="scroll" direction="left" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black'; ">( ͡° ͜ʖ ͡°)</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="8" class="Unicode"><p onclick="score(this); style.color='black'; ">ʕ•ᴥ•ʔ</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="7.5" class="Unicode"><p onclick="score(this); style.color='black';">(ง ͠° ͟ل͜ ͡°)ง</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="10"  class="Unicode"><p onclick="score(this); style.color='black';">(ಠ_ಠ)</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(ಥ﹏ಥ)</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="6" class="Unicode"><p onclick="score(this); style.color='black';">(͡ ͡° ͜ つ ͡͡°)</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="5.5" class="Unicode"><p onclick="score(this); style.color='black';">(ง'̀-'́)ง</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="6.5" class="Unicode"><p onclick="score(this); style.color='black';">﴾͡๏̯͡๏﴿</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(͡◉_◉)</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="10" class="Unicode"><p onclick="score(this); style.color='black';">(~˘▾˘)~</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black';">༼ʘ̚ل͜ʘ̚༽</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="7.9" class="Unicode"><p onclick="score(this); style.color='black';">(ಠ╭╮ಠ)</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="4.9" class="Unicode"><p onclick="score(this); style.color='black';">ᕦ(ò_óˇ)ᕤ</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="8" class="Unicode"><p onclick="score(this); style.color='black';">ᕙ(⇀‸↼‶)ᕗ</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black';">( ﾟヮﾟ)</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(ب_ب)</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="10" class="Unicode"><p onclick="score(this); style.color='black';">(¬_¬)</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black'; ">( ͡° ͜ʖ ͡°)</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="8" class="Unicode"><p onclick="score(this); style.color='black'; ">ʕ•ᴥ•ʔ</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="7.5" class="Unicode"><p onclick="score(this); style.color='black';">(ง ͠° ͟ل͜ ͡°)ง</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="10"  class="Unicode"><p onclick="score(this); style.color='black';">(ಠ_ಠ)</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(ಥ﹏ಥ)</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="6" class="Unicode"><p onclick="score(this); style.color='black';">(͡ ͡° ͜ つ ͡͡°)</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="5.5" class="Unicode"><p onclick="score(this); style.color='black';">(ง'̀-'́)ง</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="6.5" class="Unicode"><p onclick="score(this); style.color='black';">﴾͡๏̯͡๏﴿</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(͡◉_◉)</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="10" class="Unicode"><p onclick="score(this); style.color='black';">(~˘▾˘)~</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black';">༼ʘ̚ل͜ʘ̚༽</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="7.9" class="Unicode"><p onclick="score(this); style.color='black';">(ಠ╭╮ಠ)</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="4.9" class="Unicode"><p onclick="score(this); style.color='black';">ᕦ(ò_óˇ)ᕤ</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="8" class="Unicode"><p onclick="score(this); style.color='black';">ᕙ(⇀‸↼‶)ᕗ</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black';">( ﾟヮﾟ)</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(ب_ب)</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="10" class="Unicode"><p onclick="score(this); style.color='black';">(¬_¬)</p></marquee>
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<div class="footer">
+        <br /><br /><br />
+        <center>
+                <img src="/playfiles/cannon.png" class="image" height="50px" width="50px" style="position: absolute;"/>
+        </center>
+        <br /><br /><br /><br /><br />
+</div>
+<script>
+        var img =  jQuery('.image');
+        if(img.length > 0){
+                var offset = img.offset();
+                function mouse(evt){
+                        var center_x = (offset.left) + (img.width()/2);
+                        var center_y = (offset.top) + (img.height()/2);
+                        var mouse_x = evt.pageX; var mouse_y = evt.pageY;
+                        var radians = Math.atan2(mouse_x - center_x, mouse_y - center_y);
+                        var degree = (radians * (180 / Math.PI) * -1) + 90;     
+                        img.css('-moz-transform', ' rotate('+degree+'deg)');
+                        img.css('-webkit-transform', 'rotate('+degree+'deg)');
+                        img.css('-o-transform', 'rotate('+degree+'deg)');
+                        img.css('-ms-transform', 'rotate('+degree+'deg)');
+                }
+                jQuery(document).mousemove(mouse);
+        }
+</script>
+<script>
+        var timeleft = 30;
+        var s = 0;
+        document.getElementById("scoreee").innerHTML = s;
+        var gameWon = document.getElementById("gameWon");
+        var gameLost = document.getElementById("gameLost");
+                var downloadTimer = setInterval(function(){
+                        if(timeleft <= 0){
+                                clearInterval(downloadTimer);
+                                document.getElementById("countdown").innerHTML = "GAME OVER";
+                                if(s < 34){
+                                        document.getElementById("gameLost").style.visibility = "visable";
+                                        gameLost.style.visibility='visible';
+                                }
+                                if(s >= 34){
+                                        document.getElementById("gameWon").style.visibility = "visible";
+                                        gameWon.style.visibility='visible';
+                                
+                                }
+                        } else {
+                                document.getElementById("countdown").innerHTML = "TIME: " + timeleft;
+                                if(s >= 34){
+                                        document.getElementById("gameWon").style.visibility = "visible";
+                                        gameWon.style.visibility='visible';
+                                }
+
+                        }
+                timeleft -=1;
+        }, 1000);
+        function score(){
+                s = s+1;;
+                document.getElementById("scoreee").innerHTML = s;
+                return s;
+        }
+	if((s == 34) && (timeleft <= 0)){
+                document.getElementById("gameWon").style.visability = "visible";
+        }
+        if((s < 34) && (timeleft == 0)){
+                document.getElementById("gameLost").style.visibility = "visable";
+        }
+
+</script>
+</body>
+</html>
