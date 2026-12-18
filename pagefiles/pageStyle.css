@@ -22,27 +22,21 @@ marquee {
 a {
   color: green;
 }
-pre {
-      overflow-wrap: anywhere;
-      white-space: normal;
-    }
+.logoText {
+  line-height: 0.5;
+  text-align: center;
+}
 
-/* width */
+
 ::-webkit-scrollbar {
   width: 78%;
 }
-
-/* Track */
 ::-webkit-scrollbar-track {
   background: #1a1a1a; 
 }
- 
-/* Handle */
 ::-webkit-scrollbar-thumb {
   background: #009900; 
 }
-
-/* Handle on hover */
 ::-webkit-scrollbar-thumb:hover {
   background: #009900; 
 }
