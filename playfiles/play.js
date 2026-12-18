@@ -1,23 +1,33 @@
-var img =  jQuery('#cannon');
-if(img.length > 0){
-        var offset = img.offset();
-        function mouse(evt){
-                var center_x = (offset.left) + (img.width()/2);
-                var center_y = (offset.top) + (img.height()/2);
-                var mouse_x = evt.pageX; var mouse_y = evt.pageY;
-                var radians = Math.atan2(mouse_x - center_x, mouse_y - center_y);
-                var degree = (radians * (180 / Math.PI) * -1 + 180);     
-                img.css('-moz-transform', ' rotate('+degree+'deg)');
-                img.css('-webkit-transform', 'rotate('+degree+'deg)');
-                img.css('-o-transform', 'rotate('+degree+'deg)');
-                img.css('-ms-transform', 'rotate('+degree+'deg)');
+document.addEventListener("DOMContentLoaded", function () {
+    const img = document.getElementById("cannon");
+
+    if (img) {
+        function mouse(evt) {
+            const rect = img.getBoundingClientRect();
+
+            const center_x = rect.left + rect.width / 2;
+            const center_y = rect.top + rect.height / 2;
+
+            const mouse_x = evt.clientX;
+            const mouse_y = evt.clientY;
+
+            const radians = Math.atan2(
+                mouse_x - center_x,
+                mouse_y - center_y
+            );
+
+            const degree = radians * (180 / Math.PI) * -1 + 180;
+
+            img.style.transform = `rotate(${degree}deg)`;
         }
-        jQuery(document).mousemove(mouse);
-}
+
+        document.addEventListener("mousemove", mouse);
+    }
+});
 
 var timeleft = 30;
 var s = 0;
-document.getElementById("scoreee").innerHTML = s;
+document.getElementById("score").innerHTML = s;
 var gameWon = document.getElementById("gameWon");
 var gameLost = document.getElementById("gameLost");
         var downloadTimer = setInterval(function(){
@@ -45,7 +55,7 @@ var gameLost = document.getElementById("gameLost");
 }, 1000);
 function score(){
         s = s+1;;
-        document.getElementById("scoreee").innerHTML = s;
+        document.getElementById("score").innerHTML = s;
         return s;
 }
 if((s == 17) && (timeleft <= 0)){
