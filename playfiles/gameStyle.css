@@ -1,0 +1,102 @@
+@font-face {
+  font-family: 'vga';
+  src: url('PcSeniorRegular-OEnd.ttf') format('truetype'); /* Chrome 4+, Firefox 3.5, Opera 10+, Safari 3—5 */
+}
+body {
+  font-family: 'vga';
+  background-color: black;
+  color: green;
+  overflow: hidden;
+  margin: 0px;
+  padding: none;
+}
+marquee {
+  -webkit-user-select: none; 
+  -ms-user-select: none; 
+  user-select: none;
+  font-family: 'Arial', sans-serif;
+  color: green;
+  font-size: 100%;
+}
+a {
+  font-family: 'vga';
+  color: green;
+}
+p {
+  font-family: 'vga';
+  color: green;
+}
+.header {
+  width: calc(100vw - 2px);
+  height: calc(5vh - 2px);
+  border: 1px solid green;
+  text-align: center;
+}
+.infoBar {
+  width: 100%;
+}
+.infoBar td {
+  width: calc(100% / 3);
+}
+.main {
+  width: calc(100vw - 2px);
+  height: calc(95vh - 2px);
+  border: 1px solid green;
+  text-align: center;
+  cursor: crosshair;
+  overflow-x: hidden;
+  overflow-y: scroll;
+}
+#gameWon {
+  z-index: 3;
+  border: 1px solid green;
+  background-color: black;
+  position: fixed;
+  top: auto;
+  left: calc(50vw - 100px);
+  width: 200px;
+  visibility: hidden;
+  text-align: center;
+}
+#gameLost {
+  z-index: 3;
+  border: 1px solid green;
+  background-color: black;
+  position: fixed;
+  top: auto;
+  left: calc(50vw - 100px);
+  width: 200px;
+  visibility: hidden;
+  text-align: center;
+}
+#cannon {
+  width: 1px;
+  height: 1px;
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) green rgba(0, 0, 0, 0);
+  border-width: 50px;
+  background-color: black;
+  position: fixed;
+  left: calc(50% - 25px);
+  bottom: 5%;
+  z-index: 2;
+}
+/* width */
+::-webkit-scrollbar {
+  width: 78%;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #1a1a1a; 
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #009900; 
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #009900; 
+}

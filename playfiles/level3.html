@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+        <title>TEXT INVADERS</title>
+        <link rel="icon" href="favicon.ico" type="image/x-icon">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://kit.fontawesome.com/11cc7c6173.js" crossorigin="anonymous"></script>
+        <script src="play.js" defer></script>
+        <link href="gameStyle.css" rel="stylesheet">
+        <meta charset="UTF-8">
+</head>
+
+<body>
+<div id="gameWon">
+        GAME WON! <br><br>
+        <a href="level2.html">CONTINUE TO LEVEL 2 <i class="fas fa-arrow-right"></i> </a>
+</div>
+<div id="gameLost">
+        LOSS: <br><br> GAME OVER.
+</div>
+
+<div id="cannon"></div>
+
+<div class="header">
+        <table class="infoBar">
+                <tbody>
+                <tr>
+                        <td>LEVEL 3</td>
+                        <td><span id="countdown"></span></td>
+                        <td><span id="score"></span> PTS</td>
+                </tr>
+                </tbody>
+        </table>
+</div>
+<div class="main">
+        <div>
+            <marquee behavior="scroll" direction="left" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black'; ">( ͡° ͜ʖ ͡°)</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="8" class="Unicode"><p onclick="score(this); style.color='black'; ">ʕ•ᴥ•ʔ</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="7.5" class="Unicode"><p onclick="score(this); style.color='black';">(ง ͠° ͟ل͜ ͡°)ง</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="10"  class="Unicode"><p onclick="score(this); style.color='black';">(ಠ_ಠ)</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(ಥ﹏ಥ)</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="6" class="Unicode"><p onclick="score(this); style.color='black';">(͡ ͡° ͜ つ ͡͡°)</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="5.5" class="Unicode"><p onclick="score(this); style.color='black';">(ง'̀-'́)ง</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="6.5" class="Unicode"><p onclick="score(this); style.color='black';">﴾͡๏̯͡๏﴿</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(͡◉_◉)</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="10" class="Unicode"><p onclick="score(this); style.color='black';">(~˘▾˘)~</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black';">༼ʘ̚ل͜ʘ̚༽</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="7.9" class="Unicode"><p onclick="score(this); style.color='black';">(ಠ╭╮ಠ)</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="4.9" class="Unicode"><p onclick="score(this); style.color='black';">ᕦ(ò_óˇ)ᕤ</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="8" class="Unicode"><p onclick="score(this); style.color='black';">ᕙ(⇀‸↼‶)ᕗ</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black';">( ﾟヮﾟ)</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(ب_ب)</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="10" class="Unicode"><p onclick="score(this); style.color='black';">(¬_¬)</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black'; ">( ͡° ͜ʖ ͡°)</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="8" class="Unicode"><p onclick="score(this); style.color='black'; ">ʕ•ᴥ•ʔ</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="7.5" class="Unicode"><p onclick="score(this); style.color='black';">(ง ͠° ͟ل͜ ͡°)ง</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="10"  class="Unicode"><p onclick="score(this); style.color='black';">(ಠ_ಠ)</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(ಥ﹏ಥ)</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="6" class="Unicode"><p onclick="score(this); style.color='black';">(͡ ͡° ͜ つ ͡͡°)</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="5.5" class="Unicode"><p onclick="score(this); style.color='black';">(ง'̀-'́)ง</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="6.5" class="Unicode"><p onclick="score(this); style.color='black';">﴾͡๏̯͡๏﴿</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(͡◉_◉)</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="10" class="Unicode"><p onclick="score(this); style.color='black';">(~˘▾˘)~</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black';">༼ʘ̚ل͜ʘ̚༽</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="7.9" class="Unicode"><p onclick="score(this); style.color='black';">(ಠ╭╮ಠ)</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="4.9" class="Unicode"><p onclick="score(this); style.color='black';">ᕦ(ò_óˇ)ᕤ</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="8" class="Unicode"><p onclick="score(this); style.color='black';">ᕙ(⇀‸↼‶)ᕗ</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black';">( ﾟヮﾟ)</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(ب_ب)</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="10" class="Unicode"><p onclick="score(this); style.color='black';">(¬_¬)</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black'; ">( ͡° ͜ʖ ͡°)</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="8" class="Unicode"><p onclick="score(this); style.color='black'; ">ʕ•ᴥ•ʔ</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="7.5" class="Unicode"><p onclick="score(this); style.color='black';">(ง ͠° ͟ل͜ ͡°)ง</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="10"  class="Unicode"><p onclick="score(this); style.color='black';">(ಠ_ಠ)</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(ಥ﹏ಥ)</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="6" class="Unicode"><p onclick="score(this); style.color='black';">(͡ ͡° ͜ つ ͡͡°)</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="5.5" class="Unicode"><p onclick="score(this); style.color='black';">(ง'̀-'́)ง</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="6.5" class="Unicode"><p onclick="score(this); style.color='black';">﴾͡๏̯͡๏﴿</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(͡◉_◉)</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="10" class="Unicode"><p onclick="score(this); style.color='black';">(~˘▾˘)~</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black';">༼ʘ̚ل͜ʘ̚༽</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="7.9" class="Unicode"><p onclick="score(this); style.color='black';">(ಠ╭╮ಠ)</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="4.9" class="Unicode"><p onclick="score(this); style.color='black';">ᕦ(ò_óˇ)ᕤ</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="8" class="Unicode"><p onclick="score(this); style.color='black';">ᕙ(⇀‸↼‶)ᕗ</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black';">( ﾟヮﾟ)</p></marquee>
+            <marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(ب_ب)</p></marquee>
+            <marquee behavior="scroll" direction="left" scrollamount="10" class="Unicode"><p onclick="score(this); style.color='black';">(¬_¬)</p></marquee>
+            <br><br><br><br><br><br>
+        </div>
+</div>
+<script>
+        var timeleft = 30;
+        var s = 0;
+        document.getElementById("score").innerHTML = s;
+        var gameWon = document.getElementById("gameWon");
+        var gameLost = document.getElementById("gameLost");
+                var downloadTimer = setInterval(function(){
+                        if(timeleft <= 0){
+                                clearInterval(downloadTimer);
+                                document.getElementById("countdown").innerHTML = "GAME OVER";
+                                if(s < 51){
+                                        document.getElementById("gameLost").style.visibility = "visible";
+                                        gameLost.style.visibility='visible';
+                                }
+                                if(s >= 51){
+                                        document.getElementById("gameWon").style.visibility = "visible";
+                                        gameWon.style.visibility='visible';
+                                
+                                }
+                        } else {
+                                document.getElementById("countdown").innerHTML = "TIME: " + timeleft;
+                                if(s >= 51){
+                                        document.getElementById("gameWon").style.visibility = "visible";
+                                        gameWon.style.visibility='visible';
+                                }
+
+                        }
+                timeleft -=1;
+        }, 1000);
+        function score(){
+                s = s+1;;
+                document.getElementById("score").innerHTML = s;
+                return s;
+        }
+        if((s == 51) && (timeleft <= 0)){
+                document.getElementById("gameWon").style.visibility = "visible";
+        }
+        if((s < 51) && (timeleft == 0)){
+                document.getElementById("gameLost").style.visibility = "visible";
+        }
+
+</script>
+</body>
+</html>
