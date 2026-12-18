@@ -54,6 +54,47 @@
                 <br><br><br><br><br><br>
         </div>
 </div>
+<script>
+        var timeleft = 30;
+        var s = 0;
+        document.getElementById("score").innerHTML = s;
+        var gameWon = document.getElementById("gameWon");
+        var gameLost = document.getElementById("gameLost");
+                var downloadTimer = setInterval(function(){
+                        if(timeleft <= 0){
+                                clearInterval(downloadTimer);
+                                document.getElementById("countdown").innerHTML = "GAME OVER";
+                                if(s < 17){
+                                        document.getElementById("gameLost").style.visibility = "visible";
+                                        gameLost.style.visibility='visible';
+                                }
+                                if(s >= 17){
+                                        document.getElementById("gameWon").style.visibility = "visible";
+                                        gameWon.style.visibility='visible';
+                                
+                                }
+                        } else {
+                                document.getElementById("countdown").innerHTML = "TIME: " + timeleft;
+                                if(s >= 17){
+                                        document.getElementById("gameWon").style.visibility = "visible";
+                                        gameWon.style.visibility='visible';
+                                }
 
+                        }
+                timeleft -=1;
+        }, 1000);
+        function score(){
+                s = s+1;;
+                document.getElementById("score").innerHTML = s;
+                return s;
+        }
+        if((s == 17) && (timeleft <= 0)){
+                document.getElementById("gameWon").style.visibility = "visible";
+        }
+        if((s < 17) && (timeleft == 0)){
+                document.getElementById("gameLost").style.visibility = "visible";
+        }
+
+</script>
 </body>
 </html>
