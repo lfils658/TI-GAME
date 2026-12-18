@@ -10,12 +10,16 @@
   <script src="https://kit.fontawesome.com/11cc7c6173.js" crossorigin="anonymous"></script>
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <style>
+    @font-face {
+        font-family: 'vga';
+        src: url('PcSeniorRegular-OEnd.ttf') format('truetype'); /* Chrome 4+, Firefox 3.5, Opera 10+, Safari 3—5 */
+    }
     body {
         background-color: green
     }
     iframe {
         width: 98vw;
-        height: 98vh;
+        height: 99vh;
         padding: none;
         margin: 0;
         position: fixed;
@@ -23,12 +27,26 @@
         left: auto;
         border: 1px solid green;
     }
+    #button {
+        background-color: green;
+        border: 1px solid black;
+        color: black;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        z-index: 2;
+        position: fixed;
+        top: 5px;
+        left: 10px;
+        font-family: 'vga';
+    }
   </style>
 </head>
 
 <!--ENDHEAD-->
 
 <body>
+    <a href="https://lfils658.github.io/TI-GAME/"><div id="button">EXIT GAME</button></a>
     <iframe src="playfiles/level1.html"></iframe>
 </body>
 </html>
