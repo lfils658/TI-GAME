@@ -35,7 +35,7 @@ var gameLost = document.getElementById("gameLost");
                         clearInterval(downloadTimer);
                         document.getElementById("countdown").innerHTML = "GAME OVER";
                         if(s < 17){
-                                document.getElementById("gameLost").style.visibility = "visable";
+                                document.getElementById("gameLost").style.visibility = "visible";
                                 gameLost.style.visibility='visible';
                         }
                         if(s >= 17){
@@ -59,8 +59,8 @@ function score(){
         return s;
 }
 if((s == 17) && (timeleft <= 0)){
-        document.getElementById("gameWon").style.visability = "visible";
+        document.getElementById("gameWon").style.visibility = "visible";
 }
 if((s < 17) && (timeleft == 0)){
-        document.getElementById("gameLost").style.visibility = "visable";
+        document.getElementById("gameLost").style.visibility = "visible";
 }
