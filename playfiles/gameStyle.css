@@ -131,4 +131,5 @@ div.mane {
   background-color: black;
   position: relative;
   left: 50%;
+  z-index: 2;
 }
