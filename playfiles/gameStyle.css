@@ -129,7 +129,7 @@ div.mane {
   border-color: black black green black;
   border-width: 50px;
   background-color: black;
-  position: absolute;
+  position: fixed;
   left: 50%;
   bottom: 10%;
   z-index: 2;
