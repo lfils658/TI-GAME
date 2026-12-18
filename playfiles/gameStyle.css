@@ -40,6 +40,7 @@ p {
   border: 1px solid green;
   text-align: center;
   cursor: crosshair;
+  overflow: scroll;
 }
 .footer{
   width: calc(100vw - 2px);
@@ -49,7 +50,7 @@ p {
 }
 
 
-
+/*
 div.mane {
   width: 98%;
   height: 100%;
@@ -57,7 +58,6 @@ div.mane {
   cursor: crosshair;
   line-height: 50%;
 }
-/*
 .header {  
   z-index: 2;
   position: -webkit-sticky;
