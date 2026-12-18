@@ -26,6 +26,30 @@ p {
   font-family: 'vga';
   color: green;
 }
+
+
+.header {
+  width: calc(100vw - 2px);
+  height: calc(10vh - 2px);
+  border: 1px solid green;
+  text-align: center;
+}
+.main {
+  width: calc(100vw - 2px);
+  height: calc(80vh - 2px);
+  border: 1px solid green;
+  text-align: center;
+  cursor: crosshair;
+}
+.footer{
+  width: calc(100vw - 2px);
+  height: calc(10vh - 2px);
+  border: 1px solid green;
+  text-align: center;
+}
+
+
+
 div.mane {
   width: 98%;
   height: 100%;
@@ -33,6 +57,7 @@ div.mane {
   cursor: crosshair;
   line-height: 50%;
 }
+/*
 .header {  
   z-index: 2;
   position: -webkit-sticky;
@@ -50,7 +75,7 @@ div.mane {
   width: 100%;
   text-align: center;
   border-top: 1px solid green;
-}
+}*/
 #gameWon {
   z-index: 3;
   border: 1px solid green;
@@ -85,12 +110,14 @@ div.mane {
   color: green;
   border-collapse: collapse;
 }
+/*
 .hrow::after {
   box-sizing: border-box;
   content: "";
   clear: both;
   display: table;
 }
+*/
 #cannon {
   width: 1px;
   height: 1px;
