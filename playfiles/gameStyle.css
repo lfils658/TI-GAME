@@ -52,34 +52,20 @@ p {
   border: 1px solid green;
   background-color: black;
   position: fixed;
-  top: calc(50vh - 201px);
-  right: calc(50vw - 201px);
-  margin: auto;
+  top: auto;
+  left: auto;
   visibility: hidden;
-  display: block;
-  width: 200px;
-  height: 200px;
   text-align: center;
-  font-family: 'vga';
-  color: green;
-  border-collapse: collapse;
 }
 #gameLost {
   z-index: 3;
   border: 1px solid green;
   background-color: black;
   position: fixed;
-  top: calc(50vh - 201px);
-  right: calc(50vw - 201px);
-  margin: auto;
+  top: auto;
+  left: auto;
   visibility: hidden;
-  display: block;
-  width: 200px;
-  height: 200px;
   text-align: center;
-  font-family: 'vga';
-  color: green;
-  border-collapse: collapse;
 }
 #cannon {
   width: 1px;
