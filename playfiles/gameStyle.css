@@ -28,7 +28,7 @@ p {
 }
 .header {
   width: calc(100vw - 2px);
-  height: calc(10vh - 2px);
+  height: calc(5vh - 2px);
   border: 1px solid green;
   text-align: center;
 }
@@ -40,7 +40,7 @@ p {
 }
 .main {
   width: calc(100vw - 2px);
-  height: calc(90vh - 2px);
+  height: calc(95vh - 2px);
   border: 1px solid green;
   text-align: center;
   cursor: crosshair;
