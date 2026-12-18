@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TEXT INVADERS</title>
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link href="https://fonts.googleapis.com/css?family=Lexend+Zetta&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://kit.fontawesome.com/11cc7c6173.js" crossorigin="anonymous"></script>
+<script src="playfiles/play.js"></script>
+<style src="playfiles/gameStyle.css"
+<meta charset="UTF-8">
+
+</head>
+
+<body bgcolor="#000000">
+<div class="header">
+        <div class="hrow">
+                <div class="col-a">
+                        <p>
+                                <a href="index.html">
+                                        <i class="fas fa-home"></i>
+                                </a>
+                        </p>
+                </div>
+                <div class="col-b">
+                        <p><span id="scoreee" style="font-family: 'vga'; color:green; font-size:100%;"></span> PTS </p>
+                </div>
+                <div class="col-b">
+                        <p><span id="countdown" style="font-family: 'vga'; color:green; font-size:100%;"></span></p>
+                </div>
+                <div class="col-b">
+                        <p>LEVEL 1</p>
+                </div>
+        </div>
+        <audio hidden autoplay src="/playfiles/v302files/music.ogg" type="audio/ogg">ERROR.</audio>
+</div>
+<div id="gameWon">
+        <p style="test-allign: center;">GAME WON!</p>
+        <p><a href="/play2.html" style="text-allign: center;">CONTINUE TO LEVEL 2 <i class="fas fa-arrow-right"></i> </a></p>
+</div>
+<div id="gameLost">
+        <p style="text-allign: center">LOSS:</p>
+        <p style=" text-allign: center;">GAME OVER</p>
+        <p><a href="/" style="text-allign: center;">RETURN HOME <i class="fas fa-home"></i></a></p>
+</div>
+
+<marquee behavior="scroll" direction="left" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black'; ">( ͡° ͜ʖ ͡°)</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="8" class="Unicode"><p onclick="score(this); style.color='black'; ">ʕ•ᴥ•ʔ</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="7.5" class="Unicode"><p onclick="score(this); style.color='black';">(ง ͠° ͟ل͜ ͡°)ง</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="10"  class="Unicode"><p onclick="score(this); style.color='black';">(ಠ_ಠ)</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(ಥ﹏ಥ)</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="6" class="Unicode"><p onclick="score(this); style.color='black';">(͡ ͡° ͜ つ ͡͡°)</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="5.5" class="Unicode"><p onclick="score(this); style.color='black';">(ง'̀-'́)ง</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="6.5" class="Unicode"><p onclick="score(this); style.color='black';">﴾͡๏̯͡๏﴿</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(͡◉_◉)</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="10" class="Unicode"><p onclick="score(this); style.color='black';">(~˘▾˘)~</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black';">༼ʘ̚ل͜ʘ̚༽</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="7.9" class="Unicode"><p onclick="score(this); style.color='black';">(ಠ╭╮ಠ)</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="4.9" class="Unicode"><p onclick="score(this); style.color='black';">ᕦ(ò_óˇ)ᕤ</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="8" class="Unicode"><p onclick="score(this); style.color='black';">ᕙ(⇀‸↼‶)ᕗ</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="9" class="Unicode"><p onclick="score(this); style.color='black';">( ﾟヮﾟ)</p></marquee>
+<marquee behavior="scroll" direction="right" scrollamount="7" class="Unicode"><p onclick="score(this); style.color='black';">(ب_ب)</p></marquee>
+<marquee behavior="scroll" direction="left" scrollamount="10" class="Unicode"><p onclick="score(this); style.color='black';">(¬_¬)</p></marquee>
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<div class="footer">
+        <br /><br /><br />
+        <center>
+                <img src="/playfiles/cannon.png" class="image" height="50px" width="50px" style="position: absolute;"/>
+        </center>
+        <br /><br /><br /><br /><br />
+</div>
+
+</body>
+</html>
