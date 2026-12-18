@@ -1,0 +1,48 @@
+@font-face {
+  font-family: 'vga';
+  src: url('PcSeniorRegular-OEnd.ttf') format('truetype'); /* Chrome 4+, Firefox 3.5, Opera 10+, Safari 3—5 */
+}
+body {
+  font-family: 'vga';
+  background-color: black;
+  color: green;
+  overflow: hidden;
+  margin: 0px;
+  padding: none;
+  text-align: center;
+}
+marquee {
+  -webkit-user-select: none; 
+  -ms-user-select: none; 
+  user-select: none;
+  font-family: 'Arial', sans-serif;
+  color: green;
+  font-size: 100%;
+}
+a {
+  color: green;
+}
+pre {
+      overflow-wrap: anywhere;
+      white-space: normal;
+    }
+
+/* width */
+::-webkit-scrollbar {
+  width: 78%;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #1a1a1a; 
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #009900; 
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #009900; 
+}
