@@ -7,6 +7,7 @@ body {
   font-family: 'vga';
   background-color: black;
   color: green;
+  overflow: hidden;
 }
 
 marquee {
@@ -43,15 +44,18 @@ p {
 .main {
   width: calc(100vw - 2px);
   height: calc(80vh - 2px);
-  border: 1px solid green;
+  border: 1px solid;
+  border-color: green green black green;
   text-align: center;
   cursor: crosshair;
-  overflow: scroll;
+  overflow-x: hidden;
+  overflow-y: scroll;
 }
 .footer{
   width: calc(100vw - 2px);
   height: calc(10vh - 2px);
-  border: 1px solid green;
+  border: 1px solid;
+  border-color: black green green green;
   text-align: center;
 }
 
@@ -131,4 +135,6 @@ div.mane {
   border-color: black black green black;
   border-width: 50px;
   background-color: black;
+  position: relative;
+  left: 50%;
 }
