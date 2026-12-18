@@ -8,6 +8,8 @@ body {
   background-color: black;
   color: green;
   overflow: hidden;
+  margin: 0px;
+  padding: none;
 }
 
 marquee {
@@ -43,20 +45,12 @@ p {
 }
 .main {
   width: calc(100vw - 2px);
-  height: calc(80vh - 2px);
-  border: 1px solid;
-  border-color: green green black green;
+  height: calc(90vh - 2px);
+  border: 1px solid green;
   text-align: center;
   cursor: crosshair;
   overflow-x: hidden;
   overflow-y: scroll;
-}
-.footer{
-  width: calc(100vw - 2px);
-  height: calc(10vh - 2px);
-  border: 1px solid;
-  border-color: black green green green;
-  text-align: center;
 }
 
 
