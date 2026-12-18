@@ -3,7 +3,6 @@
 <head>
 <title>TEXT INVADERS</title>
 <link rel="icon" href="favicon.ico" type="image/x-icon">
-<link href="https://fonts.googleapis.com/css?family=Lexend+Zetta&display=swap" rel="stylesheet">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="https://kit.fontawesome.com/11cc7c6173.js" crossorigin="anonymous"></script>
 <script src="play.js"></script>
@@ -23,10 +22,10 @@
                         </p>
                 </div>
                 <div class="col-b">
-                        <p><span id="scoreee" style="font-family: 'vga'; color:green; font-size:100%;"></span> PTS </p>
+                        <p><span id="scoreee"></span> PTS </p>
                 </div>
                 <div class="col-b">
-                        <p><span id="countdown" style="font-family: 'vga'; color:green; font-size:100%;"></span></p>
+                        <p><span id="countdown"></span></p>
                 </div>
                 <div class="col-b">
                         <p>LEVEL 1</p>
@@ -63,11 +62,7 @@
 <marquee behavior="scroll" direction="left" scrollamount="10" class="Unicode"><p onclick="score(this); style.color='black';">(¬_¬)</p></marquee>
 <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 <div class="footer">
-        <br /><br /><br />
-        <center>
-                <img src="/playfiles/cannon.png" class="image" height="50px" width="50px" style="position: absolute;"/>
-        </center>
-        <br /><br /><br /><br /><br />
+                <div id="cannon"></div>
 </div>
 
 </body>
